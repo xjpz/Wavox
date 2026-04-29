@@ -1,0 +1,409 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		71A1001C2BD000000000001F /* WavoxApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A1000F2BD000000000001F /* WavoxApp.swift */; };
+		71A1001D2BD000000000001F /* VoiceChangerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100102BD000000000001F /* VoiceChangerState.swift */; };
+		71A1001E2BD000000000001F /* VoiceDetectionSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100112BD000000000001F /* VoiceDetectionSettings.swift */; };
+		71A1001F2BD000000000001F /* VoicePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100122BD000000000001F /* VoicePreset.swift */; };
+		71A100202BD000000000001F /* AudioSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100132BD000000000001F /* AudioSessionManager.swift */; };
+		71A100212BD000000000001F /* VoiceActivityDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100142BD000000000001F /* VoiceActivityDetector.swift */; };
+		71A100222BD000000000001F /* SpeechSegmentBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100152BD000000000001F /* SpeechSegmentBuffer.swift */; };
+		71A100232BD000000000001F /* VoiceEffectProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100162BD000000000001F /* VoiceEffectProcessor.swift */; };
+		71A100242BD000000000001F /* VoiceChangerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100172BD000000000001F /* VoiceChangerEngine.swift */; };
+		71A100252BD000000000001F /* MainVoiceChangerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100182BD000000000001F /* MainVoiceChangerView.swift */; };
+		71A100262BD000000000001F /* VoicePresetGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A100192BD000000000001F /* VoicePresetGrid.swift */; };
+		71A100272BD000000000001F /* AudioLevelMeterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A1001A2BD000000000001F /* AudioLevelMeterView.swift */; };
+		71A100282BD000000000001F /* AdvancedSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A1001B2BD000000000001F /* AdvancedSettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		71A100082BD000000000001F /* Wavox.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Wavox.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		71A1000F2BD000000000001F /* WavoxApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WavoxApp.swift; sourceTree = "<group>"; };
+		71A100102BD000000000001F /* VoiceChangerState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceChangerState.swift; sourceTree = "<group>"; };
+		71A100112BD000000000001F /* VoiceDetectionSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceDetectionSettings.swift; sourceTree = "<group>"; };
+		71A100122BD000000000001F /* VoicePreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoicePreset.swift; sourceTree = "<group>"; };
+		71A100132BD000000000001F /* AudioSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionManager.swift; sourceTree = "<group>"; };
+		71A100142BD000000000001F /* VoiceActivityDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceActivityDetector.swift; sourceTree = "<group>"; };
+		71A100152BD000000000001F /* SpeechSegmentBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechSegmentBuffer.swift; sourceTree = "<group>"; };
+		71A100162BD000000000001F /* VoiceEffectProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceEffectProcessor.swift; sourceTree = "<group>"; };
+		71A100172BD000000000001F /* VoiceChangerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceChangerEngine.swift; sourceTree = "<group>"; };
+		71A100182BD000000000001F /* MainVoiceChangerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainVoiceChangerView.swift; sourceTree = "<group>"; };
+		71A100192BD000000000001F /* VoicePresetGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoicePresetGrid.swift; sourceTree = "<group>"; };
+		71A1001A2BD000000000001F /* AudioLevelMeterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioLevelMeterView.swift; sourceTree = "<group>"; };
+		71A1001B2BD000000000001F /* AdvancedSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvancedSettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		71A100052BD000000000001F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		71A100012BD000000000001F = {
+			isa = PBXGroup;
+			children = (
+				71A1000A2BD000000000001F /* Wavox */,
+				71A100092BD000000000001F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		71A100092BD000000000001F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				71A100082BD000000000001F /* Wavox.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		71A1000A2BD000000000001F /* Wavox */ = {
+			isa = PBXGroup;
+			children = (
+				71A1000F2BD000000000001F /* WavoxApp.swift */,
+				71A1000B2BD000000000001F /* Models */,
+				71A1000C2BD000000000001F /* Audio */,
+				71A1000D2BD000000000001F /* Views */,
+			);
+			path = Wavox;
+			sourceTree = "<group>";
+		};
+		71A1000B2BD000000000001F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				71A100102BD000000000001F /* VoiceChangerState.swift */,
+				71A100112BD000000000001F /* VoiceDetectionSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		71A1000C2BD000000000001F /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				71A100122BD000000000001F /* VoicePreset.swift */,
+				71A100132BD000000000001F /* AudioSessionManager.swift */,
+				71A100142BD000000000001F /* VoiceActivityDetector.swift */,
+				71A100152BD000000000001F /* SpeechSegmentBuffer.swift */,
+				71A100162BD000000000001F /* VoiceEffectProcessor.swift */,
+				71A100172BD000000000001F /* VoiceChangerEngine.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		71A1000D2BD000000000001F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				71A100182BD000000000001F /* MainVoiceChangerView.swift */,
+				71A100192BD000000000001F /* VoicePresetGrid.swift */,
+				71A1001A2BD000000000001F /* AudioLevelMeterView.swift */,
+				71A1001B2BD000000000001F /* AdvancedSettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		71A100072BD000000000001F /* Wavox */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71A1002C2BD000000000001F /* Build configuration list for PBXNativeTarget "Wavox" */;
+			buildPhases = (
+				71A100042BD000000000001F /* Sources */,
+				71A100052BD000000000001F /* Frameworks */,
+				71A100062BD000000000001F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Wavox;
+			productName = Wavox;
+			productReference = 71A100082BD000000000001F /* Wavox.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		71A100022BD000000000001F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					71A100072BD000000000001F = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+				};
+			};
+			buildConfigurationList = 71A100032BD000000000001F /* Build configuration list for PBXProject "Wavox" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = 71A100012BD000000000001F;
+			productRefGroup = 71A100092BD000000000001F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				71A100072BD000000000001F /* Wavox */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		71A100062BD000000000001F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		71A100042BD000000000001F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71A1001C2BD000000000001F /* WavoxApp.swift in Sources */,
+				71A1001D2BD000000000001F /* VoiceChangerState.swift in Sources */,
+				71A1001E2BD000000000001F /* VoiceDetectionSettings.swift in Sources */,
+				71A1001F2BD000000000001F /* VoicePreset.swift in Sources */,
+				71A100202BD000000000001F /* AudioSessionManager.swift in Sources */,
+				71A100212BD000000000001F /* VoiceActivityDetector.swift in Sources */,
+				71A100222BD000000000001F /* SpeechSegmentBuffer.swift in Sources */,
+				71A100232BD000000000001F /* VoiceEffectProcessor.swift in Sources */,
+				71A100242BD000000000001F /* VoiceChangerEngine.swift in Sources */,
+				71A100252BD000000000001F /* MainVoiceChangerView.swift in Sources */,
+				71A100262BD000000000001F /* VoicePresetGrid.swift in Sources */,
+				71A100272BD000000000001F /* AudioLevelMeterView.swift in Sources */,
+				71A100282BD000000000001F /* AdvancedSettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		71A100292BD000000000001F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		71A1002A2BD000000000001F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		71A1002D2BD000000000001F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AGQDQFK98K;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "哇声";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "哇声需要使用麦克风来录制语音并播放变声效果。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cc.xjpz.wavox;
+				PRODUCT_NAME = Wavox;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		71A1002E2BD000000000001F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AGQDQFK98K;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "哇声";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "哇声需要使用麦克风来录制语音并播放变声效果。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cc.xjpz.wavox;
+				PRODUCT_NAME = Wavox;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		71A100032BD000000000001F /* Build configuration list for PBXProject "Wavox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71A100292BD000000000001F /* Debug */,
+				71A1002A2BD000000000001F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		71A1002C2BD000000000001F /* Build configuration list for PBXNativeTarget "Wavox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71A1002D2BD000000000001F /* Debug */,
+				71A1002E2BD000000000001F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 71A100022BD000000000001F /* Project object */;
+}
