@@ -6,21 +6,19 @@ struct AdvancedSettingsView: View {
 
     var body: some View {
         DisclosureGroup {
-            VStack(spacing: 18) {
-                SettingSlider(
+            VStack(spacing: 14) {
+                LevelPicker(
                     title: "停顿时长",
-                    value: $settings.silenceDuration,
-                    range: 0.5...1.5,
-                    step: 0.1,
-                    suffix: "秒"
+                    selection: $settings.silenceDurationLevel,
+                    options: SilenceDurationLevel.allCases,
+                    titleProvider: \.title
                 )
 
-                SettingSlider(
+                LevelPicker(
                     title: "识别灵敏度",
-                    value: $settings.sensitivity,
-                    range: 0.2...0.9,
-                    step: 0.05,
-                    suffix: ""
+                    selection: $settings.sensitivityLevel,
+                    options: SensitivityLevel.allCases,
+                    titleProvider: \.title
                 )
             }
             .padding(.top, 14)
@@ -36,32 +34,24 @@ struct AdvancedSettingsView: View {
     }
 }
 
-private struct SettingSlider: View {
+private struct LevelPicker<Option: Identifiable & Hashable>: View {
     let title: String
-    @Binding var value: Double
-    let range: ClosedRange<Double>
-    let step: Double
-    let suffix: String
+    @Binding var selection: Option
+    let options: [Option]
+    let titleProvider: (Option) -> String
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            HStack {
-                Text(title)
-                    .font(.subheadline.weight(.medium))
-                Spacer()
-                Text(displayValue)
-                    .font(.subheadline.monospacedDigit())
-                    .foregroundStyle(.secondary)
+            Text(title)
+                .font(.subheadline.weight(.medium))
+
+            Picker(title, selection: $selection) {
+                ForEach(options) { option in
+                    Text(titleProvider(option))
+                        .tag(option)
+                }
             }
-
-            Slider(value: $value, in: range, step: step)
+            .pickerStyle(.segmented)
         }
-    }
-
-    private var displayValue: String {
-        if suffix.isEmpty {
-            return String(format: "%.2f", value)
-        }
-        return String(format: "%.1f%@", value, suffix)
     }
 }

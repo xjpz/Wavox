@@ -5,38 +5,40 @@ struct VoicePresetGrid: View {
     let isDisabled: Bool
 
     private let columns = [
-        GridItem(.adaptive(minimum: 112), spacing: 12)
+        GridItem(.flexible(), spacing: 8),
+        GridItem(.flexible(), spacing: 8),
+        GridItem(.flexible(), spacing: 8)
     ]
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        VStack(alignment: .leading, spacing: 10) {
             Text("音色")
                 .font(.headline)
 
-            LazyVGrid(columns: columns, spacing: 12) {
+            LazyVGrid(columns: columns, spacing: 8) {
                 ForEach(VoicePreset.allCases) { preset in
                     Button {
                         selectedPreset = preset
                     } label: {
-                        VStack(spacing: 10) {
+                        VStack(spacing: 6) {
                             Image(systemName: preset.symbolName)
-                                .font(.title2)
-                                .frame(height: 28)
+                                .font(.system(size: 20, weight: .semibold))
+                                .frame(height: 22)
 
                             Text(preset.name)
-                                .font(.body.weight(.semibold))
+                                .font(.subheadline.weight(.semibold))
                                 .lineLimit(1)
-                                .minimumScaleFactor(0.8)
+                                .minimumScaleFactor(0.75)
                         }
                         .frame(maxWidth: .infinity)
-                        .frame(height: 94)
+                        .frame(height: 64)
                     }
                     .buttonStyle(PresetButtonStyle(isSelected: selectedPreset == preset))
                     .disabled(isDisabled)
                 }
             }
         }
-        .padding(18)
+        .padding(14)
         .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 8))
     }
 }
